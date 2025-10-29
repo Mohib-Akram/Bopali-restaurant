@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+}
+
+.text {
+  line-height: 1px;
+}
+
+@media (max-width:991px) {
+  .logo {
+    top: 0px;
+    position: relative;
+    height: 80px;
+
+  }
+}
+
+@media (min-width:992px) {
+  .no {
+    display: none;
+  }
+}
+
+@media (min-width: 320px) {
+  .navbar-collapse {
+    text-align: center;
+  }
+
+  .contact {
+    margin-top: 20px;
+    justify-content: center;
+    display: flex;
+  }
+}
+
+.top {
+  background-color: black;
+}
+
+@media (max-width:589px) {
+  .top {
+    display: none;
+  }
+}
+
+.page1 {
+  background-image: url("images/Frame.png");
+  height: 60vh;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+@media (max-width:991px) {
+
+  .logo2,
+  .text2 li,
+  .end {
+    display: none;
+  }
+}
+
+.about {
+  height: 30vh;
+  display: flex;
+  margin: auto;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.page3 {
+  background-image: url("images/Frame1.jpg");
+  background-position: center;
+  background-size: cover;
+}
+
+@media (max-width:991px) {
+  .para {
+    text-align: center;
+  }
+}
+
+.page4 {
+  background-image: url("images/Group\ 34078.png");
+  background-position: center;
+  background-size: cover;
+}
+
+.three {
+  position: relative;
+}
+
+@media (max-width:991px) {
+  .food {
+    text-align: center;
+  }
+}
+
+@media (min-width:992px) {
+  .three {
+    margin-top: -300px !important;
+    left: 100px;
+    padding-bottom: 200px;
+  }
+}
+
+@media (max-width:991px) {
+  .czr {
+    text-align: center;
+  }
+}
+
+/* .cicr img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: auto;
+  display: block;
+} */
+
+.custom-arrows {
+  display: flex;
+  gap: 8px;
+}
+
+.custom-arrows button {
+  background: #65a30d;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  color: #fff;
+}
+
+.chef-name {
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.chef-role {
+  color: #dc2626;
+  font-size: 14px;
+}
+    .testimonial-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(34, 197, 56, 0.1);
+      padding: 20px;
+      height: 100%;
+    }
+
+    .testimonial-card img {
+      width: 80px;
+      height: 80px;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    .testimonial-name {
+      font-weight: bold;
+      margin: 0;
+    }
+
+    .testimonial-role {
+      font-size: 14px;
+      color: rgb(108, 187, 35);
+      margin-bottom: 10px;
+    }
+
+    .splide__pagination {
+      margin-top: 15px;
+    }

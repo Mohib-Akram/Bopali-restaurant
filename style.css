@@ -1,0 +1,108 @@
+.text{
+    line-height: 1px;
+}
+.page1{
+    background-image:url("assets/Frame\ \(1\).png") ;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+}
+.text1{
+    background-color: rgba(255,255,255,0.8);
+    width: 35%;
+    border-radius: 20px;
+    margin: auto;
+    
+}
+.logo{
+    top: 60px;
+    position: relative;
+}
+@media (max-width:991px){
+    .logo{
+        top: 0px;
+        position: relative;
+        height: 80px;
+    }
+}
+
+@media(max-width:768px)  {
+    .text1{
+        width: 50%;
+    }
+}
+@media(max-width:576px){
+    .text1{
+        width: 80%;
+    }
+}
+
+
+.navbar{
+    height: 90px;
+}
+.biryani{
+    background-image: url('assets/biryani.jpg'); 
+    background-size: cover; 
+    background-position: center; 
+    height: 300px;
+}
+.nihari{
+    background-image: url('assets/nihari1.jpg'); 
+    background-size: cover; 
+    background-position: center; 
+    height: 300px;
+}
+.malai{
+    background-image: url('assets/malai.jpg'); 
+    background-size: cover; 
+    background-position: center; 
+    height: 300px;
+}
+.halwa{
+    background-image: url('assets/halwa.jpg'); 
+    background-size: cover; 
+    background-position: center; 
+    height: 300px;
+}
+.beef{
+    background-image: url('assets/beef.jpg'); 
+    background-size: cover; 
+    background-position: center; 
+    height: 300px;
+}
+.tikka{
+    background-image: url('assets/tikka.jpg'); 
+    background-size: cover; 
+    background-position: center; 
+    height: 300px;
+}
+.card:hover{
+  background-color: #CC3333;
+}
+.page4{
+    background-image:url("assets/image 6.png") ;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+}
+section{
+    background-color: #FFF8EE;
+    
+}
+.but a:hover{
+    background-color: #CC3333;
+}
+@media (max-width:767px) {
+    .aling-div{
+        margin: auto;
+        display: flex;
+        justify-content: center;
+        text-align: center;
+    }
+    
+}
